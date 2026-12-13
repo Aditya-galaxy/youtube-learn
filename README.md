@@ -4,8 +4,6 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Next.js 15](https://img.shields.io/badge/Next.js-15-black?logo=next.js)](https://nextjs.org)
 
-**[Live on Cloud Run →](https://youtube-learn-761390104675.us-east4.run.app)**
-
 Type a topic and get a real course built from YouTube: modules and lessons in a defensible
 teaching order, each backed by a lecture that actually plays, with an AI tutor sitting
 alongside every lesson. It also ships a curated catalogue including Harvard CS50, MIT 18.06,
